@@ -23,6 +23,8 @@ SGLang / Ascend NPU 上的知识、操作手册与故障排查记录。
 
 ## 快速入口
 
+**算子开发** → [`operators/`](./operators/README.md) · 通用算子开发、sgl-kernel-npu 上游规范和实战 review 记录。
+
 **K3 项目总入口** → [`projects/kimi-k3/README.md`](./projects/kimi-k3/README.md)：按问题直达原理、操作、案例与历史证据，不必扫描全仓库。
 
 **GDN/SSM 学习入口** → [Qwen3.6：状态、投影与 shape](./knowledge/models/qwen3-6-gdn-state-and-shapes.md)：保留学习中的正确回答与接续问题，从基础走到 SGLang 状态源码和 PR #43845。
